@@ -36,6 +36,14 @@ keyboard-gebruikers, zoals gehandicapte gebruikers van schermlezers of mensen di
 
 
 Aria-id zijn niet uniek
+
+Waarom is dat een probleem:
+
+De waarde van een ARIA-ID moet uniek zijn om te voorkomen dat andere instanties over het hoofd worden gezien door ondersteunende technologieën.
+
+<img width="379" alt="Schermafbeelding 2023-10-16 123553 aria" src="https://github.com/Ronabundy1/all-human-wcag-audit/assets/118179932/15415c89-df7a-4445-baf6-568a02890959">
+
+
  
 
 
