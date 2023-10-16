@@ -31,6 +31,10 @@ bijvoorbeeld in de code hierboven weergeven is het beter om de alt attribuut lee
 
 Links hebben geen herkenbare naam
 
+keyboard-gebruikers, zoals gehandicapte gebruikers van schermlezers of mensen die geen muis kunnen gebruiken, kunnen alleen de koppelingen en formulierelementen activeren die programmatische focus kunnen krijgen. Alle gebeurtenissen die exclusief worden geactiveerd door andere soorten focus, bijvoorbeeld onmouseover-gebeurtenissen die afhankelijk zijn van de muisbewegingsfocus, zijn niet toegankelijk voor toetsenbordgebruikers. Alleen koppelingen en formulierelementen krijgen standaard toetsenbordfocus. Pas elementen die geen links of formuliercomponenten zijn aan om focus te krijgen door tabindex="0" toe te voegen.
+
+
+
 Aria-id zijn niet uniek
  
 
