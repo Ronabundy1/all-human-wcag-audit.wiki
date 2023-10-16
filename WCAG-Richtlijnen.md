@@ -20,6 +20,15 @@ Als een knop geen toegankelijke naam heeft, kondigen schermlezers deze aan als '
 
 Image heeft een als alt naam een reduant tekst
 
+Waarom is dat een probleem?
+
+Gezien de pictogrammarkering <img alt="Home Page"/> zegt de aangrenzende tekst bijvoorbeeld ook "Home Page". In een dergelijk scenario kondigt een schermlezer deze inhoud aan de gebruiker aan als 'Home Page Home Page'. De redundantie is onnodig en mogelijk verwarrend:
+
+<img width="721" alt="Schermafbeelding 2023-10-16 121556 reduant f" src="https://github.com/Ronabundy1/all-human-wcag-audit/assets/118179932/a9da565a-d2bf-4b02-aa8a-96e2cdb51099">
+
+bijvoorbeeld in de code hierboven weergeven is het beter om de alt attribuut leeg te houden
+
+
 Links hebben geen herkenbare naam
 
 Aria-id zijn niet uniek
