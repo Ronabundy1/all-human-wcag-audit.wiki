@@ -1,4 +1,4 @@
-Mijn Algemene Observatie:
+### Mijn Algemene Observatie:
 Toen ik de website "https://www.sprintersports.com/nl/puma-future-play-ag-0351462" met alleen het toetsenbord gebruikte, verliep mijn ervaring over het algemeen soepel. Ik kon de website gemakkelijk verkennen zonder dat ik de muis hoefde te gebruiken.
 
 Navigatie met de Tab-toets:
