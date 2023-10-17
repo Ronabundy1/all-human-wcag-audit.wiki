@@ -1,7 +1,7 @@
 ### Mijn Algemene Observatie:
 Toen ik de website "https://www.sprintersports.com/nl/puma-future-play-ag-0351462" met alleen het toetsenbord gebruikte, verliep mijn ervaring over het algemeen soepel. Ik kon de website gemakkelijk verkennen zonder dat ik de muis hoefde te gebruiken.
 
-Navigatie met de Tab-toets:
+Navigatie met de Tabtoets:
 Het navigeren met de tabtoets was vrij logisch en intuïtief. Ik kon gemakkelijk door de verschillende elementen op de pagina bladeren, zoals links en knoppen. De volgorde waarin de focus verschoof leek goed overeen te komen met de opmaak van de pagina.
 
 ### ## Focusindicatoren:
