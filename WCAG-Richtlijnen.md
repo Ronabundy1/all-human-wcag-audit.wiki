@@ -7,7 +7,7 @@ Light house test heeft een score aangeven van 77%
 
 ## Problemen die zijn geconstateerd:
 
-Knoppen hebben geen toegankelijke naam
+**Knoppen hebben geen toegankelijke naam**
 
 Waarom dat een probleem is?
 
@@ -18,7 +18,7 @@ Als een knop geen toegankelijke naam heeft, kondigen schermlezers deze aan als '
 <img width="748" alt="Schermafbeelding 2023-10-16 120010 correct sol" src="https://github.com/Ronabundy1/all-human-wcag-audit/assets/118179932/0a1a6024-252b-4827-b88f-956e613dac4a">
 
 
-Image heeft een als alt naam een reduant tekst
+**Image heeft een als alt naam een reduant tekst**
 
 Waarom is dat een probleem?
 
@@ -29,13 +29,12 @@ Gezien de pictogrammarkering <img alt="Home Page"/> zegt de aangrenzende tekst b
 bijvoorbeeld in de code hierboven weergeven is het beter om de alt attribuut leeg te houden
 
 
-Links hebben geen herkenbare naam
+**Links hebben geen herkenbare naam**
 
-keyboard-gebruikers, zoals gehandicapte gebruikers van schermlezers of mensen die geen muis kunnen gebruiken, kunnen alleen de koppelingen en formulierelementen activeren die programmatische focus kunnen krijgen. Alle gebeurtenissen die exclusief worden geactiveerd door andere soorten focus, bijvoorbeeld onmouseover-gebeurtenissen die afhankelijk zijn van de muisbewegingsfocus, zijn niet toegankelijk voor toetsenbordgebruikers. Alleen koppelingen en formulierelementen krijgen standaard toetsenbordfocus. Pas elementen die geen links of formuliercomponenten zijn aan om focus te krijgen door tabindex="0" toe te voegen.
+Gebruikers die een toetsenbord gebruiken, zoals mensen met een beperking die schermlezers gebruiken of degenen die geen muis kunnen gebruiken, kunnen alleen klikken op de links en invulformulieren waarop ze kunnen inzoomen. Sommige acties op een website, zoals dingen die gebeuren wanneer je met de muis over een element gaat, werken niet met het toetsenbord. Standaard kun je alleen klikken op links en invulformulieren. Maar als je andere dingen, die geen links of formulieren zijn, toegankelijk wilt maken voor het toetsenbord, kun je een speciale code gebruiken genaamd 'tabindex="0"'. Hiermee kun je die elementen met het toetsenbord selecteren."
 
 
-
-Aria-id zijn niet uniek
+**Aria-id zijn niet uniek**
 
 Waarom is dat een probleem:
 
