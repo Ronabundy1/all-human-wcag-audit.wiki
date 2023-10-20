@@ -3,6 +3,14 @@
 Ik heb een Light test gedaan bij de website https://www.sprintersports.com/nl
 Aktiesport en Perry port zijn samengevoegd tot een en hebben onlangs een vrij nieuw website ontwerpen
 
+
+
+<img width="378" alt="Schermafbeelding 2023-10-20 021109 score" src="https://github.com/Ronabundy1/all-human-wcag-audit/assets/118179932/a6d322d2-24f5-4431-a1bd-9cd91a5d7681">
+
+
+
+
+
 Light house test heeft een score aangeven van 77%
 
 ## Problemen die zijn geconstateerd:
